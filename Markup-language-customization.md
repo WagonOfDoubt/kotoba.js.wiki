@@ -1,4 +1,4 @@
-kotoba.js have highly customisable markup language.
+kotoba.js has highly customisable markup language.
 
 All markup settings are stored in single [JSON](https://json.org/) configuration file located at [/containers/node/parser.json](https://github.com/WagonOfDoubt/kotoba.js/blob/master/containers/node/parser.json).
 
@@ -28,7 +28,7 @@ This JSON file contains an array of objects (directives), each representing one 
 ...
 ```
 
-Both `initiator` and `terminator` are required, if directive has no `terminator`, like `> greentext quotes`, than `terminator` should be a newline character ("\n"):
+Both `initiator` and `terminator` are required, if directive has no `terminator`, like `> greentext quotes`, then `terminator` should be a newline character ("\n"):
 
 ```json
 ...
