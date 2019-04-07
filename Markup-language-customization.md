@@ -1,6 +1,6 @@
-kotoba.js has highly customisable markup language.
+kotoba.js has highly customizable markup language.
 
-All markup settings are stored in single [JSON](https://json.org/) configuration file located at [/containers/node/parser.json](https://github.com/WagonOfDoubt/kotoba.js/blob/master/containers/node/parser.json).
+All markup settings are stored in single [JSON](https://json.org/) configuration file located at [/app/src/json/parser.json](https://github.com/WagonOfDoubt/kotoba.js/blob/master/app/src/json/parser.json).
 
 ## Configuration
 
